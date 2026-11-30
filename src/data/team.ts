@@ -1,5 +1,5 @@
 // The founders. Shown on the home page and the About page.
-// Photos live in src/assets/photos/ (samuel.jpg, freek.jpg).
+// Photos live in src/assets/photos/ (samuel.jpg). Without a photo, an anonymous avatar shows.
 export const team = [
   {
     photo: 'samuel',
@@ -10,11 +10,11 @@ export const team = [
     linkedin: '',
   },
   {
-    photo: 'freek',
+    photo: '',
     name: 'Freek',
     role: 'Co-founder · Commercial lead',
     // TODO: replace with Freek's own bio.
-    bio: 'Freek comes from SAP sales and leads the commercial side of All Set Partners: client relationships, scoping and proposals, making sure every project is clearly defined from the start.',
+    bio: 'Freek comes from sales at a leading ERP vendor and leads the commercial side of All Set Partners: client relationships, scoping and proposals, making sure every project is clearly defined from the start.',
     email: 'freek@allsetpartners.com',
     linkedin: '',
   },

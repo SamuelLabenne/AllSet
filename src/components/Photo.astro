@@ -13,6 +13,8 @@ interface Props {
   sizes?: string;
   loading?: 'eager' | 'lazy';
   tone?: 'light' | 'dark';
+  /** What shows when the photo file is missing: a labelled placeholder, or an anonymous avatar (people). */
+  fallback?: 'placeholder' | 'avatar';
 }
 
 const {
@@ -23,6 +25,7 @@ const {
   sizes = '(max-width: 800px) 100vw, 50vw',
   loading = 'lazy',
   tone = 'light',
+  fallback = 'placeholder',
 } = Astro.props;
 
 const src = findPhoto(name);
@@ -40,6 +43,17 @@ const src = findPhoto(name);
       quality={80}
       loading={loading}
     />
+  ) : fallback === 'avatar' ? (
+    <svg
+      class:list={['photo', 'avatar', className]}
+      viewBox="0 0 100 100"
+      preserveAspectRatio="xMidYMax slice"
+      aria-hidden="true"
+    >
+      <rect width="100" height="100" fill="#dfe6f0"></rect>
+      <circle cx="50" cy="40" r="17" fill="#b4c0d3"></circle>
+      <path d="M13 100c0-22 16.6-36 37-36s37 14 37 36z" fill="#b4c0d3"></path>
+    </svg>
   ) : (
     <div class:list={['photo', 'placeholder', tone, className]} role="img" aria-label={alt}>
       <span class="label">

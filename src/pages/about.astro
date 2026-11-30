@@ -29,7 +29,7 @@ const values = [
 
 <Base
   title="About"
-  description="All Set Partners is an Odoo consultancy and official Odoo partner, founded by Sam and Freek: two friends from Brussels, now based in Perth and Madrid."
+  description="All Set Partners is an Odoo consultancy and official Odoo partner, founded by Sam and Freek: two friends from Brussels, now based in Australia and Spain."
 >
   <section class="page-header">
     <div class="container">
@@ -47,7 +47,7 @@ const values = [
       <div class="story-head reveal">
         <p class="eyebrow">Our story</p>
         <h2 class="statement">
-          Friends since high school in Brussels. <span>Now in Perth and Madrid.</span>
+          Friends since high school in Brussels. <span>Now in Australia and Spain.</span>
         </h2>
       </div>
       <div class="story-text reveal" style="--d:1">
@@ -87,6 +87,7 @@ const values = [
               <div class="portrait">
                 <Photo
                   name={f.photo}
+                  fallback="avatar"
                   alt={`Portrait of ${f.name}`}
                   widths={[400, 700, 1000]}
                   sizes="(max-width: 760px) 100vw, 45vw"

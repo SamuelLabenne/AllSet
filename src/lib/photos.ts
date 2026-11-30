@@ -7,6 +7,7 @@ const photos = import.meta.glob<{ default: ImageMetadata }>(
 );
 
 export function findPhoto(name: string): ImageMetadata | undefined {
+  if (!name) return undefined;
   const match = Object.entries(photos).find(([path]) =>
     new RegExp(`/${name}\\.(jpe?g|png|webp)$`, 'i').test(path),
   );
