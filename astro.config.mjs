@@ -2,9 +2,9 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// While Freek reviews, the site is served from https://samuellabenne.github.io/AllSet/.
-// At launch, set CUSTOM_DOMAIN to 'allsetpartners.com' and add public/CNAME.
-const CUSTOM_DOMAIN = '';
+// Live at https://allsetpartners.com (public/CNAME holds the same domain). Set CUSTOM_DOMAIN to '' to build
+// for the GitHub Pages project address (https://samuellabenne.github.io/AllSet/) instead.
+const CUSTOM_DOMAIN = 'allsetpartners.com';
 
 export default defineConfig({
   site: CUSTOM_DOMAIN ? `https://${CUSTOM_DOMAIN}` : 'https://samuellabenne.github.io',

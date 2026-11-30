@@ -22,7 +22,7 @@ export const SITE = {
   // visitor accepts cookies in the consent banner. Empty = no analytics at all.
   analyticsId: '',
   // Keep search engines out while Freek reviews on the github.io address. Set to true at launch.
-  indexable: false,
+  indexable: true,
   policiesUpdated: '2026-11-25',
 };
 

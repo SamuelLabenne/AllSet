@@ -2,8 +2,7 @@
 
 Website for All Set Partners (ASP), an Odoo consultancy and official Odoo partner working with
 businesses in Australia and Europe. Built with [Astro](https://astro.build) as a static site and
-deployed to GitHub Pages. It's currently in review at
-**https://samuellabenne.github.io/AllSet/** and will move to **https://allsetpartners.com** at launch.
+deployed to GitHub Pages. It's live at **https://allsetpartners.com**.
 
 Pages: Home, About, Contact, Privacy policy, Cookie policy, 404.
 
@@ -69,12 +68,10 @@ To add Google Analytics, put the GA4 measurement ID in `analyticsId` in `src/con
 only loads after a visitor accepts, and the policies list it automatically. Bump
 `policiesUpdated` whenever the policies change.
 
-## Going live on allsetpartners.com
+## The domain, allsetpartners.com
 
-1. In `astro.config.mjs`, set `CUSTOM_DOMAIN = 'allsetpartners.com'` and add `public/CNAME`
-   containing `allsetpartners.com`.
-2. In `src/config/site.ts`, set `indexable: true`.
-3. Push to `main`, then set the custom domain and **Enforce HTTPS** as below.
+`astro.config.mjs` builds for `CUSTOM_DOMAIN = 'allsetpartners.com'` (`public/CNAME` holds the same
+name), and `indexable: true` in `src/config/site.ts` lets search engines in.
 
 Domain setup:
 - Cloudflare DNS: four `A` and four `AAAA` records on `@` pointing to GitHub Pages, and a `CNAME`
